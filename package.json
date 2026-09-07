@@ -45,7 +45,7 @@
   },
   "devDependencies": {
     "@types/node": "^25.5.0",
-    "electron": ">=30 <42",
+    "electron": ">=30 <45",
     "eslint": "^10.0.3",
     "globals": "^17.4.0",
     "prettier": "^3.0.0",
